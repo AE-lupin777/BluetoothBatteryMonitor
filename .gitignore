@@ -1,0 +1,17 @@
+bin/
+obj/
+publish/
+.publish-build/
+.packages/
+.nuget-*-cache/
+TestResults/
+.vs/
+*.user
+*.suo
+*.log
+*.csv
+diagnostic.json
+tree.txt
+settings.json
+*.exe
+*.pdb
